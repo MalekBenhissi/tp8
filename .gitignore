@@ -1,11 +1,8 @@
-# Node.js
+# Node.js dependencies
 node_modules/
-npm-debug.log
-yarn-error.log
 
-# React build
-client/node_modules/
+# React build folder
 client/build/
 
-# Environment files
+# Environment variables
 .env
